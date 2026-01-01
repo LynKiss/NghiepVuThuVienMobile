@@ -1,0 +1,130 @@
+🌐 Sitemap Website Quản Lý Thư Viện (Full Option)
+1. Trang chung
+
+/ – Trang chủ (giới thiệu, sách nổi bật, thông báo)
+
+/login – Đăng nhập
+
+/register – Đăng ký tài khoản
+
+/forgot-password – Quên mật khẩu / Reset mật khẩu
+
+/profile – Thông tin cá nhân (đổi mật khẩu, lịch sử mượn, thông báo cá nhân)
+
+/notifications – Thông báo (sách sắp đến hạn, hệ thống, tin tức thư viện)
+
+/contact – Liên hệ / Góp ý
+
+/about – Giới thiệu thư viện, nội quy
+
+2. Dành cho Độc giả
+
+/books – Danh sách sách (lọc theo tên, tác giả, thể loại, năm…)
+
+/books/:id – Chi tiết sách (mô tả, ISBN, số lượng, đánh giá, bình luận)
+
+/wishlist – Danh sách yêu thích
+
+/borrow – Đặt mượn sách online
+
+/borrow/history – Theo dõi tình trạng mượn – trả, gia hạn mượn
+
+/reviews – Đánh giá, bình luận sách
+
+/recommendations – Gợi ý sách (dựa trên lịch sử mượn/đọc)
+
+3. Dành cho Thủ thư
+
+/librarian/books – Quản lý sách (thêm, sửa, xóa, upload ảnh bìa, import/export Excel)
+
+/librarian/borrow – Quản lý mượn – trả (cho mượn, nhận trả, gia hạn, tính phí phạt quá hạn)
+
+/librarian/dashboard – Dashboard nhanh (số sách đang mượn, quá hạn, độc giả hoạt động nhiều nhất)
+
+/librarian/reports – Báo cáo cơ bản
+
+4. Dành cho Admin
+
+/admin/users – Quản lý người dùng (CRUD tài khoản, phân quyền: độc giả, thủ thư, admin)
+
+/admin/categories – Quản lý danh mục (thể loại, tác giả, nhà xuất bản, ngôn ngữ)
+
+/admin/config – Cấu hình hệ thống (quy định số ngày mượn tối đa, số sách tối đa, phí phạt)
+
+/admin/audit-log – Nhật ký hệ thống (theo dõi đăng nhập, thao tác)
+
+/admin/backup – Sao lưu & phục hồi dữ liệu
+
+5. Báo cáo & Thống kê (Admin/Thủ thư)
+
+/reports/most-borrowed – Sách mượn nhiều nhất
+
+/reports/most-active-users – Độc giả mượn nhiều nhất
+
+/reports/by-category – Thống kê theo thể loại
+
+/reports/by-publisher – Thống kê theo nhà xuất bản
+
+/reports/by-year – Thống kê theo năm xuất bản
+
+/reports/reviews – Thống kê đánh giá, bình luận
+
+/reports/finance – Thống kê phí phạt quá hạn (nếu có)
+
+6. Tính năng kỹ thuật (nâng cao)
+
+QR Code / Barcode: Mỗi sách có mã QR để quét khi mượn – trả.
+
+Realtime notifications: Gửi thông báo khi gần đến hạn trả sách.
+
+API riêng: Cho mobile app (nếu triển khai sau này).
+
+Single Sign-On (SSO) hoặc đăng nhập Google/Facebook (không bắt buộc).
+
+
+🔥 Những phần có thể mở rộng thêm
+1. Người dùng & trải nghiệm
+
+Đăng nhập 2 bước (2FA) → tăng bảo mật.
+
+Dark mode / tuỳ chỉnh giao diện → UX tốt hơn.
+
+Đa ngôn ngữ (i18n) → hỗ trợ tiếng Việt + tiếng Anh.
+
+2. Quản lý sách nâng cao
+
+Tích hợp API ngoài (Google Books API) để tự động lấy thông tin sách qua ISBN (tên, tác giả, bìa sách).
+
+Quản lý nhiều bản sao (nếu 1 cuốn sách có nhiều bản copy).
+
+Quản lý tài liệu số (E-book, PDF, Audio book) để người dùng đọc online.
+
+3. Mượn – trả nâng cao
+
+Đặt chỗ (Reservation): Nếu sách đang được mượn, độc giả có thể đặt trước.
+
+Xếp hàng chờ (Queue): Khi nhiều độc giả đặt cùng một sách.
+
+Thanh toán phí phạt online (PayPal, Momo, ZaloPay).
+
+4. Quản trị hệ thống
+
+Phân quyền chi tiết theo module (VD: Thủ thư A chỉ quản lý sách, Thủ thư B quản lý mượn trả).
+
+Hệ thống log lỗi & giám sát server (quan trọng nếu triển khai thật).
+
+5. Thống kê nâng cao
+
+Machine Learning gợi ý sách (recommender system).
+
+Biểu đồ realtime (số lượt mượn trong ngày).
+
+So sánh theo kỳ (tháng này vs tháng trước).
+
+6. Công nghệ triển khai
+
+Progressive Web App (PWA) → chạy được như app trên điện thoại.
+
+API chuẩn REST hoặc GraphQL → dễ kết nối mobile app.
+
+Realtime chat (WebSocket) để độc giả hỏi thủ thư trực tiếp.

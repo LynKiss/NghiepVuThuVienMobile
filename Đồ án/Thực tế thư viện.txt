@@ -1,0 +1,41 @@
+Bạn có muốn mình viết thêm một API NodeJS (REST) để người dùng lấy danh sách notification chưa đọc và đánh dấu da_doc = 1 sau khi xem không?
++ Thực tế thư viện:
+
+Có thể độc giả mượn 3 cuốn, hôm nay trả 1 cuốn, mai trả nốt 2 cuốn → cần quản lý trả từng quyển.
+
+Bạn có muốn mình viết thêm một API gợi ý (REST) để frontend gọi procedure này và hiển thị chi tiết “sách nào đã trả / còn lại” cho độc giả không?
+
+Cách tối ưu và tránh lỗi đồng thời
+✅ 1. Sử dụng Transaction
+
+Trong procedure như ApproveDatMuon, nên bao toàn bộ logic trong START TRANSACTION ... COMMIT.
+
+Nếu có lỗi hoặc hết bản sao → ROLLBACK.
+
+👉 Khi đó, nếu nhiều người thao tác cùng lúc, MySQL sẽ khóa (lock) bản ghi trong quá trình giao dịch.
+
+✅ 2. Khóa bản ghi (Row-level locking)
+
+Khi chọn bản sao khả dụng, bạn nên dùng:
+
+
+Người khác muốn chọn cùng bản sao sẽ phải chờ cho đến khi transaction hiện tại COMMIT hoặc ROLLBACK.
+
+✅ 3. Unique constraint hoặc check
+
+Đảm bảo rằng mỗi ban_sao_sach chỉ có thể được mượn 1 lần tại một thời điểm.
+
+Ràng buộc: chi_tiet_muon.da_tra = 0 thì bản sao đó không thể xuất hiện thêm trong phiếu khác.
+
+✅ 4. Cơ chế hàng đợi (Queue)
+
+Với hệ thống có lượng truy cập rất lớn, có thể cân nhắc đưa các yêu cầu đặt mượn vào hàng đợi (message queue), rồi xử lý tuần tự.
+
+Tuy nhiên, với thư viện thông thường, transaction + lock trong MySQL đã đủ.
+
+Nếu User 1 COMMIT → User 2 tiếp tục chạy nhưng sẽ báo lỗi "Không đủ bản sao khả dụng cho sách X".
+
+Nếu User 1 ROLLBACK → User 2 mới có thể lấy bản sao.
+
+
+ Kiểm tra kĩ xóa là đổi trạng thái , đang mượn không thể đổi tên , chú ý update 

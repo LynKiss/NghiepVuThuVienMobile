@@ -1,0 +1,56 @@
+📑 Final Checklist – Website Quản Lý Thư Viện
+1. Cơ bản (đủ cho đồ án) ✔️
+
+ Trang chủ (giới thiệu, thông báo)
+
+ Đăng nhập / Đăng ký / Đổi mật khẩu
+
+ Quản lý người dùng (Admin, Thủ thư, Độc giả)
+
+ Quản lý sách (CRUD: thêm, sửa, xoá, tìm kiếm)
+
+ Quản lý mượn – trả (ghi nhận, gia hạn)
+
+ Tìm kiếm & tra cứu sách
+
+ Thống kê & báo cáo (sách mượn nhiều, độc giả mượn nhiều, theo thể loại)
+
+2. Nâng cao (sản phẩm thực tế) 🚀
+
+ Upload ảnh bìa sách
+
+ Import/Export sách từ Excel/CSV
+
+ QR code / Barcode cho sách
+
+ Quản lý phí phạt quá hạn
+
+ Đặt chỗ (Reservation) & xếp hàng chờ (Queue)
+
+ Dashboard (biểu đồ realtime số liệu)
+
+ Thông báo (sắp hết hạn, trễ hạn)
+
+ Sao lưu & phục hồi dữ liệu
+
+3. Hiện đại (hệ thống nâng cao) 🌟
+
+ Hỗ trợ eBook, PDF, Audio book
+
+ Tích hợp Google Books API (lấy thông tin qua ISBN)
+
+ Thanh toán online (Momo, ZaloPay, Paypal)
+
+ AI gợi ý sách theo lịch sử đọc
+
+ Gamification (huy hiệu, điểm thưởng)
+
+ Mạng xã hội đọc sách (theo dõi, review, book club)
+
+ Chat realtime với thủ thư
+
+ PWA / Mobile App
+
+ Đa ngôn ngữ (i18n: tiếng Việt, tiếng Anh)
+
+ Quản lý đa chi nhánh (multi-library system)

@@ -1,0 +1,93 @@
+Như vậy website sẽ có khoảng 12 – 15 trang chính, tùy bạn muốn gộp hay tách.
+Cấu trúc ví dụ:
+
+/ (Trang chủ)
+
+/login (Đăng nhập)
+
+/register (Đăng ký)
+
+/profile (Trang cá nhân)
+
+/books (Danh sách sách)
+
+/books/:id (Chi tiết sách)
+
+/borrow (Mượn sách – Độc giả)
+
+/manage/books (Quản lý sách – Thủ thư)
+
+/manage/borrow (Mượn – Trả – Thủ thư)
+
+/admin/users (Quản lý người dùng – Admin)
+
+/admin/categories (Quản lý danh mục – Admin)
+
+/admin/reports (Thống kê – Admin)
+
+Bổ sung cần thiết
+
+Trang thông báo (Notification): Hiện nhắc nhở trả sách, sách sắp đến hạn, thông báo hệ thống.
+
+Trang nhật ký hoạt động (Audit log): Dành cho admin, theo dõi ai đã đăng nhập, thao tác gì.
+
+Trang sao lưu & phục hồi dữ liệu: Nếu bạn triển khai backend đầy đủ.
+
+🎨 Trải nghiệm người dùng
+
+Trang FAQ / Hướng dẫn sử dụng: Giúp độc giả mới biết cách tìm/mượn sách.
+
+Trang Liên hệ / Góp ý: Form gửi phản hồi, góp ý.
+
+Trang Giới thiệu thư viện: Giới thiệu về thư viện, nội quy mượn trả.
+
+📊 Nâng cao (nếu có thời gian)
+
+Trang Dashboard (Admin & Thủ thư): Thống kê nhanh số lượng sách, số lượt mượn hôm nay, cảnh báo sách quá hạn.
+
+Trang Top sách/Top độc giả: Giới thiệu những sách/độc giả nổi bật.
+
+Tích hợp API tìm bìa sách/ISBN (Google Books API chẳng hạn).
+
+Các phần có thể bổ sung thêm
+1. Hệ thống người dùng
+
+Quên mật khẩu / Reset password (qua email hoặc mã OTP).
+
+Quản lý vai trò chi tiết: Ví dụ trong thư viện có nhiều loại thủ thư (thủ thư trưởng, thủ thư phòng đọc…).
+
+Đăng nhập bằng mạng xã hội (Google, Facebook) (nếu muốn hiện đại).
+
+2. Quản lý sách nâng cao
+
+Upload ảnh bìa sách khi thêm/sửa sách.
+
+Mã QR / Barcode cho sách để khi mượn trả chỉ cần quét.
+
+Import/Export danh sách sách từ Excel/CSV.
+
+3. Quản lý mượn – trả
+
+Gia hạn mượn online (nếu độc giả chưa kịp trả).
+
+Phí phạt quá hạn (cảnh báo + hiển thị trong tài khoản độc giả).
+
+4. Trải nghiệm người dùng
+
+Danh sách yêu thích (Wishlist): Người đọc lưu lại những sách muốn mượn.
+
+Gợi ý sách (recommendation): “Người đọc cuốn này cũng hay mượn…”.
+
+Bảng xếp hạng / Review chi tiết: Top sách hay, sách mượn nhiều.
+
+5. Hệ thống quản trị
+
+Phân quyền chi tiết: Ai được thêm/sửa sách, ai chỉ được xem thống kê.
+
+Cấu hình hệ thống: Số ngày mượn tối đa, số sách được mượn tối đa…
+
+6. Kỹ thuật triển khai
+
+API riêng cho Mobile App (nếu sau này bạn muốn làm thêm ứng dụng).
+
+Realtime thông báo (sách sắp đến hạn trả → gửi thông báo popup hoặc email).

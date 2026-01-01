@@ -1,0 +1,79 @@
+.perfumeShop {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f5f5f5;
+}
+
+.headerMenuContainer,
+.headerLogoContainer,
+.headerSearchContainer,
+.headerAccountContainer,
+.headerCartContainer {
+    display: flex;
+    align-items: center;
+}
+
+.headerSearchContainer input {
+    padding: 5px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.mainContent {
+    padding: 20px;
+}
+
+.slideshowContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.slideshowContainer img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+}
+
+.boxContent {
+    margin-bottom: 20px;
+}
+
+.boxMain img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 8px;
+}
+
+.questionContainer {
+    text-align: center;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 8px;
+}
+
+.questionContainer button {
+    padding: 10px 20px;
+    margin-top: 10px;
+    background-color: #ff4081;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f5f5f5;
+}

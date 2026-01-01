@@ -1,0 +1,183 @@
+/* Container chính */
+.muon-tra-container {
+    padding: 24px;
+}
+
+/* Tiêu đề */
+.muon-tra-title {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+/* Tabs */
+.tabs {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.tab-button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.tab-button.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+.tab-button.inactive {
+    background-color: #e5e7eb;
+    color: #374151;
+}
+
+.tab-button.inactive:hover {
+    background-color: #d1d5db;
+}
+
+/* Bảng */
+.table-container {
+    overflow-x: auto;
+}
+
+.table {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    border-collapse: collapse;
+}
+
+.table thead tr {
+    background-color: #f9fafb;
+    text-align: left;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    border: 1px solid #d1d5db;
+}
+
+.table tbody tr:hover {
+    background-color: #eff6ff;
+    cursor: pointer;
+}
+
+/* Trạng thái */
+.status-badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.status-cho-duyet {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.status-dang-muon {
+    background-color: #dbeafe;
+    color: #1e40af;
+}
+
+.status-da-tra {
+    background-color: #d1fae5;
+    color: #065f46;
+}
+
+.status-qua-han {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Popup */
+.popup-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 50;
+}
+
+.popup-content {
+    background-color: white;
+    border-radius: 8px;
+    padding: 24px;
+    width: 100%;
+    max-width: 672px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+.popup-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #e5e7eb;
+    padding-bottom: 8px;
+}
+
+.popup-table {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    border-collapse: collapse;
+}
+
+.popup-table thead tr {
+    background-color: #f9fafb;
+}
+
+.popup-table th,
+.popup-table td {
+    padding: 8px;
+    border: 1px solid #e5e7eb;
+}
+
+.popup-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.popup-actions {
+    margin-top: 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.close-button {
+    padding: 8px 16px;
+    background-color: #d1d5db;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.close-button:hover {
+    background-color: #9ca3af;
+}
+
+/* Loading và error */
+.loading {
+    text-align: center;
+    padding: 24px;
+}
+
+.error {
+    color: #dc2626;
+    padding: 24px;
+}
+
+.no-data {
+    padding: 24px;
+    text-align: center;
+}
